@@ -1,0 +1,73 @@
+@import url('https://googleapis.com');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --background-color: #545454;
+    --text-color: white;
+}
+body{
+      background: #5de0e6;
+    background: linear-gradient(90deg, #5de0e6 0%, #004aad 100%);
+    font-family: 'Poppins', sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+}
+.Loqo{
+    width: 110px;
+    margin-left: 50px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+.contaın1{
+    margin-left: 200px;
+}
+.contaın1 a{
+    text-decoration: none;
+    color: var(--text-color);
+    margin-right: 20px;
+    font-size: large;
+    transition: 0.5s;
+    display: inline-block;
+}
+.contaın1 a:hover{
+   transform: scale(1.1);
+}
+
+.container2nav .btn1{
+    background-color: transparent;
+    border: none;
+    color: var(--text-color);
+    font-size: large;
+    margin-right: 40px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.container2nav .btn1:hover{
+  transform: scale(1.1);
+}
+.container2nav .btn2{
+    background-color: transparent;
+    border: 2px gray solid;
+    border-radius: 10px;
+    width: 100px;
+    height: 40px;
+    color: var(--text-color);
+    font-size: large;
+    margin-right: 20px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.container2nav .btn2:hover{
+  transform: scale(1.1);
+}
+.container2nav .drop{
+    margin-right: 90px;
+    text-decoration: none;
+    color: var(--text-color);
+}
